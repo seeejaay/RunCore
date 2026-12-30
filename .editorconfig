@@ -1,0 +1,38 @@
+root = true
+
+# Global defaults
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# C#
+[*.cs]
+indent_size = 4
+
+# .NET project files
+[*.{csproj,props,targets,slnx}]
+indent_size = 2
+
+# JavaScript and TypeScript
+[*.{js,jsx,ts,tsx,mjs,cjs}]
+indent_size = 2
+
+# JSON and YAML
+[*.{json,yml,yaml}]
+indent_size = 2
+
+# Markdown
+[*.md]
+trim_trailing_whitespace = false
+
+# Python
+[*.py]
+indent_size = 4
+
+# Makefiles
+[Makefile]
+indent_style = tab

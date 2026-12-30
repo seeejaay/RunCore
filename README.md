@@ -1,86 +1,60 @@
 # RunCore
 
-RunCore is a personal running dashboard that connects to Strava, syncs
-activities, and renders your latest route in a clean, minimal UI.
+RunCore is an AI-powered running coach that provides personalized
+training recommendations based on an athlete's goals, fitness
+level, and running history.
 
-## Features
+## Project Status
 
-- Strava OAuth sign-in and activity sync
-- Stores tokens and activities in Firebase Firestore
-- Renders the latest route polyline on the dashboard
-- Tailwind v4 + shadcn/ui styling
-- NextAuth session handling
+Early development — repository and architecture foundation.
 
-## Tech Stack
+## Planned Features
 
-- Next.js 16 (App Router)
-- React 19
-- NextAuth
-- Firebase (Firestore)
-- Tailwind CSS v4 + shadcn/ui
-- next-themes
+- GPX file import and activity management
+- Running performance analytics
+- Personalized training plans
+- AI-assisted workout reviews
+- Adaptive training recommendations
+- Training plan revision history
+
+## Technology Stack
+
+| Layer            | Technology            |
+| ---------------- | --------------------- |
+| Frontend         | Next.js, TypeScript   |
+| Backend          | ASP.NET Core 10, C#   |
+| Database         | PostgreSQL            |
+| ORM              | Entity Framework Core |
+| Containerization | Docker Compose        |
+| CI/CD            | GitHub Actions        |
+| AI               | Google Gemini         |
+
+## Architecture
+
+RunCore adopts a decoupled architecture organized within a
+polyglot monorepo.
+
+The frontend and backend will communicate through REST APIs
+and maintain independent dependencies, builds, tests,
+and deployment pipelines.
+
+## Repository Structure
+
+- apps/ — Application source code
+- docs/ — Technical documentation and architecture decisions
+
+## Architecture Decision Records
+
+- [ADR-0001: Adopt a Monorepo](docs/decisions/0001-monorepo.md)
+
+## Development Prerequisites
+
+- Git
+- Node.js
+- .NET 10 SDK
+- Docker Desktop with Docker Compose
 
 ## Getting Started
 
-### 1) Install
-
-```bash
-npm install
-```
-
-### 2) Environment Variables
-
-Create a `.env.local` file with:
-
-```bash
-# NextAuth
-NEXTAUTH_SECRET=your_nextauth_secret
-
-# Strava
-NEXT_PUBLIC_STRAVA_CLIENT_ID=your_strava_client_id
-STRAVA_CLIENT_SECRET=your_strava_client_secret
-
-# Google OAuth (optional)
-GOOGLE_CLIENT_ID=your_google_client_id
-GOOGLE_CLIENT_SECRET=your_google_client_secret
-
-# Firebase (client config)
-NEXT_PUBLIC_FIREBASE_API_KEY=...
-NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=...
-NEXT_PUBLIC_FIREBASE_PROJECT_ID=...
-NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=...
-NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=...
-NEXT_PUBLIC_FIREBASE_APP_ID=...
-
-# Optional utility (if you use the Strava helper in lib/strava.ts)
-STRAVA_CLIENT_ID=your_strava_client_id
-STRAVA_REFRESH_TOKEN=your_strava_refresh_token
-```
-
-### 3) Run
-
-```bash
-npm run dev
-```
-
-Open http://localhost:3000.
-
-## Scripts
-
-```bash
-npm run dev       # Start dev server (Turbopack)
-npm run build     # Production build
-npm run start     # Start production server
-npm run lint      # Lint
-npm run typecheck # TypeScript check
-npm run format    # Prettier format
-```
-
-## Notes
-
-- Strava sync stores activity data in Firestore.
-- The dashboard renders the latest route as an SVG polyline.
-
-## License
-
-MIT
+Development setup instructions will be added as applications
+are initialized.
